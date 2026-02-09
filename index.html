@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <style>
+    body {
+      background: #f3efe8;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      margin: 0;
+      color: #222;
+    }
+
+    h1 {
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 30px;
+      text-align: center;
+      margin: 50px auto 35px;
+      max-width: 900px;
+      color: #1f2d3d;
+    }
+
+    .content {
+      max-width: 900px;
+      margin: 0 auto 80px;
+      padding: 40px;
+      background-color: #ffffff;
+      border-radius: 10px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    }
+
+    .intro {
+      display: flex;
+      gap: 35px;
+      align-items: flex-start;
+    }
+
+    .profile-img {
+      width: 190px;
+      border-radius: 10px;
+      object-fit: cover;
+      border: 1px solid #f3efe8;
+    }
+
+    .intro-text {
+      flex: 1;
+    }
+
+    .intro-text p {
+      margin: 0 0 28px;
+      line-height: 1.75;
+      font-size: 17px;
+      color: #333;
+    }
+
+    /* Blog links */
+    .link-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-top: 10px;
+    }
+
+    .link-list a {
+      text-decoration: none;
+      color: #1f2d3d;
+      font-size: 16px;
+      padding: 14px 20px;
+      background-color: #f3efe8;
+      border-radius: 8px;
+      background-color: #f3efe8;
+      transition: all 0.25s ease;
+      font-weight: 500;
+    }
+
+    .link-list a:hover {
+      background-color: #1f2d3d;
+      color: #ffffff;
+      border-color: #1f2d3d;
+      transform: translateY(-2px);
+    }
+
+    footer {
+      background-color: #f3efe8;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+      color: #666;
+      border-top: 1px solid #f3efe8;
+    }
+
+    @media (max-width: 700px) {
+      .intro {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .profile-img {
+        margin: 0 auto 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>Welcome to My Blog</h1>
+
+<div class="content">
+  <div class="intro">
+    <img src="me.jpg" alt="Miguel Agunod" class="profile-img">
+
+    <div class="intro-text">
+      <p>
+        Hi, I’m Miguel Agunod, an Information Technology student with a strong interest in building practical and efficient digital solutions. This blog shares my journey in IT, including what I’m learning, projects I’m working on, and insights about technology, problem-solving, and growth in the field.
+      </p>
+
+      <div class="link-list">
+        <a href="blog1.html">Life in Three Parts</a>
+        <a href="blog2.html">How AI is impacting IT lives right now</a>
+        <a href="blog3.html">Debugging My Dreams: The IT Career I’m Building in the Next 5 Years</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  &copy; 2025 Career & Future Goals | Miguel Sid A. Agunod
+</footer>
+
+</body>
+</html>
